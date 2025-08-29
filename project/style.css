@@ -1,0 +1,324 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Estilos personalizados para la aplicación */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Hover effects para las cards */
+.hover-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Animaciones */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilos para opciones del test */
+.option-label {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.option-label:hover {
+  background-color: #e3f2fd !important;
+  border-color: #2196f3 !important;
+}
+
+/* Estilos para las cards de estadísticas */
+.stat-card {
+  transition: background-color 0.3s ease;
+}
+
+.stat-card:hover {
+  background-color: #e9ecef !important;
+}
+
+/* Estilos para los iconos de características */
+.feature-icon {
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: rgba(13, 110, 253, 0.1);
+  display: inline-block;
+}
+
+/* Estilos para las estrellas de calificación */
+.result-stars i {
+  margin: 0 0.2rem;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2.5rem;
+  }
+  
+  .display-5 {
+    font-size: 2rem;
+  }
+  
+  .hero-section {
+    padding: 2rem 0 !important;
+  }
+}
+
+/* Estilos para módulos */
+.module-card {
+  border-left: 4px solid #0d6efd;
+}
+
+.module-card:hover {
+  border-left-color: #0a58ca;
+}
+
+/* Estilos para diferentes niveles de dificultad */
+.module-card[data-module-difficulty="Fácil"] {
+  border-left-color: #198754;
+}
+
+.module-card[data-module-difficulty="Intermedio"] {
+  border-left-color: #ffc107;
+}
+
+.module-card[data-module-difficulty="Avanzado"] {
+  border-left-color: #0dcaf0;
+}
+
+.module-card[data-module-difficulty="Crítico"] {
+  border-left-color: #dc3545;
+}
+
+/* Efecto de loading para botones */
+.btn:disabled {
+  opacity: 0.6;
+}
+
+/* Mejoras visuales para alertas */
+.alert {
+  border: none;
+  border-radius: 0.75rem;
+}
+
+/* Estilos para la navbar */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+/* Mejoras para formularios */
+.form-control:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border-color: #dee2e6;
+}
+
+/* Estilos para el progreso del test */
+.progress {
+  border-radius: 0.5rem;
+}
+
+.progress-bar {
+  border-radius: 0.5rem;
+  transition: width 0.6s ease;
+}
+
+/* Estilos para las opciones del test */
+input[type="radio"]:checked + .option-label {
+  background-color: #cfe2ff !important;
+  border-color: #0d6efd !important;
+  color: #0a58ca !important;
+}
+
+/* Espaciado mejorado */
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Efectos de enfoque mejorados */
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Estilos para badges */
+.badge {
+  font-size: 0.8em;
+  padding: 0.5em 0.8em;
+}
+
+/* Loading spinner personalizado */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Estilos para el panel de administración */
+.admin-sidebar {
+  min-height: calc(100vh - 100px);
+}
+
+.admin-nav-link {
+  color: #6c757d;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.admin-nav-link:hover {
+  background-color: #f8f9fa;
+  color: #0d6efd;
+}
+
+.admin-nav-link.active {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.admin-nav-link.active:hover {
+  background-color: #0b5ed7;
+  color: white;
+}
+
+/* Estilos para cards de estadísticas */
+.stat-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background-color: rgba(13, 110, 253, 0.1);
+}
+
+/* Estilos para la tabla de pacientes */
+.patient-row:hover {
+  background-color: #f8f9fa;
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e3f2fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilos para módulos de admin */
+.module-admin-card {
+  transition: all 0.3s ease;
+}
+
+.module-admin-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Timeline para detalles de paciente */
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline-item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 0.75rem;
+  top: 2rem;
+  bottom: -1rem;
+  width: 2px;
+  background-color: #dee2e6;
+}
+
+.timeline-marker {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background-color: white;
+  border: 2px solid #dee2e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* Métricas en analytics */
+.metric-item {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #f8f9fa;
+  margin-bottom: 1rem;
+}
+
+/* Responsive para admin */
+@media (max-width: 768px) {
+  .admin-sidebar {
+    position: static !important;
+    min-height: auto;
+    margin-bottom: 2rem;
+  }
+  
+  .btn-group-sm .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Animaciones para toasts */
+.toast {
+  animation: slideInRight 0.3s ease;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
